@@ -1,0 +1,15 @@
+{
+  "schema_version": 2,
+  "version_code": 4,
+  "version_name": "0.1.0-android-alpha4",
+  "min_android_sdk": 26,
+  "changelog": [
+    "Zwischensequenzen haben auch nach „Resume Campaign“ wieder Ton",
+    "Der Umhang sitzt an den Schultern statt zwei Meter darüber",
+    "Das Radar zeigt Symbole statt farbiger Quadrate",
+    "Höhere interne Auflösung (2x, 3x, 4x) und FPS-Anzeige",
+    "Grafik und Ton lassen sich auf der Startseite und im Spiel mit CFG einstellen",
+    "Die App lädt nichts mehr herunter: Neue Versionen baust du selbst, am Handy oder am PC"
+  ],
+  "info_url": "https://github.com/DerFeineOtter/YubNub-Releases"
+}

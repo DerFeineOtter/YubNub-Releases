@@ -2,15 +2,37 @@
 
 # Release notes
 
-All builds are on the [releases page](https://github.com/DerFeineOtter/YubNub-Releases/releases). None of them contains game files.
+There are no downloads: you [build the app yourself](README.md#build-the-app) from your own game files.
+
+## Episode Alpha IV: A New Build
+
+`v0.1.0-android-alpha4` · 22 December 2026
+
+### What's new
+
+- Build the app yourself, on your phone with [Google Colab](https://colab.research.google.com/github/DerFeineOtter/YubNub/blob/main/tools/colab/build_android_colab.ipynb) or on a Windows PC
+- Higher internal resolution: 2x, 3x or 4x the original
+- Optional FPS counter
+- Graphics and sound settings on the start page and in the game under CFG
+- The app only tells you about new versions. It no longer downloads or installs anything.
+
+### Fixed
+
+- Cutscenes have sound again after "Resume Campaign"
+- The cape sits on the shoulders instead of floating above the character
+- The radar shows icons instead of colored squares
+
+### Known issues
+
+Part of the ship is missing in the campaign intro. Large battles can still drop below 30 FPS on phones. After five minutes without input the game pauses until you press a button.
+
+<p align="center"><img src="assets/saber-blue.svg" width="100%" alt=""></p>
 
 ## Episode Alpha III: The Sound Awakens
 
-`v0.1.0-android-alpha3` · 22 December 2026
+`v0.1.0-android-alpha3` · 22 December 2026 · no longer available
 
 The first YubNub build with sound, and the first made for playing with your thumbs.
-
-**You need your own unpacked game files.** The APK contains none. New here? Start with the [quick setup](docs/TESTER_GUIDE_NO_PC.md).
 
 ### What's new
 
@@ -29,18 +51,6 @@ The first YubNub build with sound, and the first made for playing with your thum
 - Pausing quickly many times no longer crashes the game
 - Buttons no longer get stuck after folding, interruptions or unplugging a gamepad
 
-### Installing
-
-**From Alpha 1 or 2:** install the new APK over the old app. Game files, settings and saves stay in place.
-
-**To see the new settings:** your old `YubNub/config.toml` is kept and works, but doesn't list them. Delete the file and the app creates a new one with every option explained (in German).
-
-This build still uses the temporary test signature. A later one will switch to a permanent signature, and you will then have to uninstall the app once. Your `YubNub/` folder stays.
-
-### Please test
-
-Sound, touch controls, gyro aiming and updates have not been tried on a real phone yet. Most helpful would be a **LOG** report from a space battle and one after folding or switching headphones.
-
 ### Known issues
 
 Capes can look stretched, the in-game radar shows squares instead of icons, and part of the ship is missing in the campaign intro. Large battles can still drop below 30 FPS on phones. After five minutes without input the game pauses until you press a button.
@@ -49,7 +59,7 @@ Capes can look stretched, the in-game radar shows squares instead of icons, and 
 
 ## Episode Alpha II: Order in the Ranks
 
-`v0.1.0-android-alpha2` · 22 December 2026 · not available here
+`v0.1.0-android-alpha2` · 22 December 2026
 
 ### What's new
 
@@ -66,6 +76,6 @@ Capes can look stretched, the in-game radar shows squares instead of icons, and 
 
 ## Episode Alpha I: A New Port
 
-`v0.1.0-android-alpha1` · 22 December 2026 · not available here
+`v0.1.0-android-alpha1` · 22 December 2026
 
 The first build that runs on Android phones: title screen, menus and training mission, with touch controls, gamepad support, screenshots and bug reports. It had no sound.

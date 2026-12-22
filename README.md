@@ -30,7 +30,7 @@ This is an alpha. Expect glitches, and please report them. The app's own setup s
 
 ## Install on your phone
 
-1. Download [`app-release.apk`](https://github.com/DerFeineOtter/YubNub-Releases/releases/download/v0.1.0-android-alpha3/app-release.apk) and open it. If Android asks, allow installing unknown apps.
+1. Download [`app-release.apk`](https://github.com/DerFeineOtter/YubNub-Releases/releases/download/v0.1.0-android-alpha3/app-release.apk) and open it. If Android asks, allow installing unknown apps. If Google Play Protect stops you, see [Questions](#questions).
 2. Open **YubNub**, tap **Allow Access** (*Zugriff erlauben*), enable YubNub in the list and go back. The app creates a `YubNub` folder in your internal storage.
 3. With a file manager, copy the contents of your `DATA` folder into `YubNub/game/`:
 
@@ -109,6 +109,8 @@ From Alpha 3 on, the app looks for updates by itself and offers to install them.
 A report contains the log, your screenshots and device information (model, Android version, graphics driver). It contains no game files and no saves. If you attach it to a public [issue](https://github.com/DerFeineOtter/YubNub-Releases/issues), anyone can download it.
 
 ## Questions
+
+<details><summary><b>Google Play Protect says "App scan recommended".</b></summary><br>Play Protect asks this about apps it hasn't seen before, on the first install and sometimes on updates. <b>Scan app</b> sends the APK to Google for a check first. To install without that, tap <b>More details</b>, then <b>Install without scanning</b>. Nothing is installed until you answer.</details>
 
 <details><summary><b>The app says my files don't match.</b></summary><br>YubNub works with one specific version of the game. The message on the screen tells you what is wrong: missing files, or a <code>main.dol</code> from another version.</details>
 

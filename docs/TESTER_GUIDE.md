@@ -4,7 +4,7 @@
 
 ## Setup
 
-1. Install the APK and launch **YubNub**.
+1. Install the APK and launch **YubNub**. Google Play Protect may say it hasn't seen this app before. **Scan app** sends the APK to Google for a check first. To install without that, tap **More details**, then **Install without scanning**.
 2. Tap **"Allow Access"** (*Zugriff erlauben*), enable YubNub in the list, and return to the app. It will automatically create the `YubNub` folder in your internal storage.
 3. Copy your unpacked game files into `Internal Storage/YubNub/game/` (via USB from a PC or using a file manager). Afterward, these entries must exist:
    - `YubNub/game/sys/main.dol`
@@ -12,6 +12,8 @@
 4. Tap **"Check Again"** (*Erneut prüfen*). If everything matches, the game launches automatically; otherwise, the app will display the reason (for example, a mismatched `main.dol` version).
 
 ### Updating from Earlier Builds
+
+The app offers new versions by itself. Tap **Update**, then confirm in the Android installer. The Play Protect question can appear again; the update is not installed until you answer it.
 
 Starting with the first release-signed APK, future updates can be installed directly over the existing app without losing data. When switching from an older debug-signed Alpha build, uninstall the old app once first — your `YubNub/` folder, game files, and saves remain intact.
 

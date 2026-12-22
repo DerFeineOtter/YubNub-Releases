@@ -4,14 +4,14 @@
 
 ## 1. Install & Copy Game Files
 
-1. Download and tap the **YubNub APK** on your phone to install it (allow **"Install unknown apps"** if prompted).
+1. Download and tap the **YubNub APK** on your phone to install it (allow **"Install unknown apps"** if prompted). Google Play Protect may say it hasn't seen this app before. **Scan app** sends the APK to Google for a check first. To install without that, tap **More details**, then **Install without scanning**.
 2. Open **YubNub**, tap **"Allow Access"** (*Zugriff erlauben*), enable YubNub in the list, and return to the app. This creates the `YubNub` folder in your internal storage.
 3. Open your file manager and copy the contents of your game's `DATA` folder directly into `Internal Storage/YubNub/game/`. You do **not** need the `UPDATE` folder. Afterward, the structure must look like this:
    * `Internal Storage/YubNub/game/sys/main.dol`
    * `Internal Storage/YubNub/game/files/` (all disc files inside)
 4. Go back to **YubNub** and tap **"Check Again"** (*Erneut prüfen*). If everything is in the right place, the game will launch right away.
 
-*Updating:* Starting with the first release-signed APK, future updates can be installed directly over the existing app. If you are switching from an older debug-signed Alpha build, uninstall it once first — your `YubNub/` folder and save files remain intact.
+*Updating:* The app offers new versions by itself. Tap **Update**, then confirm in the Android installer and answer the Play Protect question if it appears. Starting with the first release-signed APK, future updates can be installed directly over the existing app. If you are switching from an older debug-signed Alpha build, uninstall it once first — your `YubNub/` folder and save files remain intact.
 
 ## 2. Basic Controls
 

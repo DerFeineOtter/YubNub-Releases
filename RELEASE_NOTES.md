@@ -4,13 +4,46 @@
 
 There are no downloads: you [build the app yourself](README.md#build-the-app) from your own game files.
 
+## Episode Beta I: The Bots Awaken
+
+`v0.0.1-beta` · 23 December 2026
+
+### What's new
+
+- New start page “command bridge” with bridge, mods, settings and controls, in German and English
+- Import game files in the app, from a folder or a ZIP file
+- Back up and restore saves
+- Optional mods straight from ZIP files: HD textures, sounds, videos and interface
+- Graphics profiles, dynamic resolution, and a limit of 30 or 60 frames per second
+- New touch buttons HERO, SEAT and ITEM, and a gamepad layout like in current shooters
+- One tap is enough on the title screen
+- Builder for Linux and macOS, and a Colab notebook without a GitHub account
+
+### Fixed
+
+- Bots keep moving and fighting, drivers free themselves, and starfighters stay in the battle
+- Music plays during battles
+- Levels on the ground have a sky instead of black
+- Dark maps keep some basic light
+- The spawn map shows the right names, and ranks and classes in the choice of characters are readable
+- The whole ship is visible in the campaign intro
+- Black picture on some phones with Adreno graphics, such as the Redmi Note 9 Pro
+- Incomplete game files are noticed instead of causing a crash later
+- Less crackling in the sound after loading
+
+### Known issues
+
+Large battles can still drop below 30 FPS on phones. The spawn map stays black on Death Star II, Star Destroyer and Invisible Hand; choosing a spawn point works anyway. After five minutes without input the game pauses until you press a button.
+
+<p align="center"><img src="assets/saber-green.svg" width="100%" alt=""></p>
+
 ## Episode Alpha IV: A New Build
 
 `v0.1.0-android-alpha4` · 22 December 2026
 
 ### What's new
 
-- Build the app yourself, on your phone with [Google Colab](https://colab.research.google.com/github/DerFeineOtter/YubNub/blob/main/tools/colab/build_android_colab.ipynb) or on a Windows PC
+- Build the app yourself, on your phone with [Google Colab](https://colab.research.google.com/github/DerFeineOtter/YubNub-Releases/blob/main/build_android_colab.ipynb) or on a Windows PC
 - Higher internal resolution: 2x, 3x or 4x the original
 - Optional FPS counter
 - Graphics and sound settings on the start page and in the game under CFG

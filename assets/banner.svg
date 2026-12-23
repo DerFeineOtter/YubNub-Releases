@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="YubNub for Android. Episode Alpha IV: A New Build">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" role="img" aria-label="YubNub for Android. Episode Beta I: The Bots Awaken">
 <defs><radialGradient id="p" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#4f9a6b"/><stop offset=".55" stop-color="#1d4a35"/><stop offset="1" stop-color="#04100b"/></radialGradient>
 <radialGradient id="h"><stop offset=".86" stop-color="#6fe3a1" stop-opacity=".35"/><stop offset="1" stop-color="#6fe3a1" stop-opacity="0"/></radialGradient>
 <linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
@@ -238,12 +238,12 @@
 <text x="600" y="66" font-size="24" fill="#4bd5ee">A short time ago, on a phone not so far away&#8230;</text>
 <text x="600" y="212" font-size="158" font-weight="700" fill="#000" stroke="#ffe81f" stroke-width="5" textLength="800" lengthAdjust="spacingAndGlyphs">YUBNUB</text>
 <text x="600" y="252" font-size="19" fill="#ffe81f" textLength="420">BUILD IT YOURSELF</text>
-<text x="600" y="314" font-size="21" fill="#ffe81f" font-weight="700">EPISODE ALPHA IV</text>
-<text x="600" y="345" font-size="28" fill="#ffe81f" font-weight="700">A NEW BUILD</text>
-<text x="600" y="380" font-size="23" fill="#ffe81f" textLength="443" lengthAdjust="spacingAndGlyphs">The ready-made app is gone. But hidden</text>
-<text x="600" y="409" font-size="26" fill="#ffe81f" textLength="550" lengthAdjust="spacingAndGlyphs">workshops across the galaxy still hold the</text>
-<text x="600" y="441" font-size="29" fill="#ffe81f" textLength="654" lengthAdjust="spacingAndGlyphs">plans, and any recruit with a phone can now</text>
-<text x="600" y="478" font-size="32.5" fill="#ffe81f" textLength="764" lengthAdjust="spacingAndGlyphs">forge their own from the game files they own.</text>
-<text x="600" y="518" font-size="36.5" fill="#ffe81f" textLength="789" lengthAdjust="spacingAndGlyphs">The capes sit right, the radar sees again,</text>
-<text x="600" y="564" font-size="41" fill="#ffe81f" textLength="906" lengthAdjust="spacingAndGlyphs">and no story is told in silence anymore…</text>
+<text x="600" y="314" font-size="21" fill="#ffe81f" font-weight="700">EPISODE BETA I</text>
+<text x="600" y="345" font-size="28" fill="#ffe81f" font-weight="700">THE BOTS AWAKEN</text>
+<text x="600" y="380" font-size="23" fill="#ffe81f" textLength="443" lengthAdjust="spacingAndGlyphs">The bots have left their long sleep and</text>
+<text x="600" y="409" font-size="26" fill="#ffe81f" textLength="550" lengthAdjust="spacingAndGlyphs">march to battle once again, with music in</text>
+<text x="600" y="441" font-size="29" fill="#ffe81f" textLength="654" lengthAdjust="spacingAndGlyphs">the air. Skies return to dark worlds, and a</text>
+<text x="600" y="478" font-size="32.5" fill="#ffe81f" textLength="764" lengthAdjust="spacingAndGlyphs">new command bridge awaits every recruit who</text>
+<text x="600" y="518" font-size="36.5" fill="#ffe81f" textLength="789" lengthAdjust="spacingAndGlyphs">forges the app from the game files they own,</text>
+<text x="600" y="564" font-size="41" fill="#ffe81f" textLength="906" lengthAdjust="spacingAndGlyphs">on a phone or on a computer far, far away…</text>
 </svg>

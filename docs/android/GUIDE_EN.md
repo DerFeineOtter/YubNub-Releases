@@ -1,6 +1,6 @@
 # YubNub on Your Android Phone: Guide
 
-*As of Beta 0.0.1 · [Deutsche Anleitung](ANLEITUNG_DE.md)*
+*As of Beta 0.0.2 · [Deutsche Anleitung](ANLEITUNG_DE.md)*
 
 YubNub brings a classic Wii shooter to your phone as an app of its own. This guide takes you from the first click into the game. You need no prior knowledge.
 
@@ -168,8 +168,8 @@ The app opens with four areas:
 |---|---|
 | **Bridge** | Status, **PLAY**, graphics profile, import of the game files, backup and restore of saves, update check |
 | **Mods** | Import mods, switch them on and off, change their order |
-| **Settings** | Graphics, sound, mods and the fixes for the game |
-| **Controls** | Pictures of the touch layouts, gyro and the gamepad layout |
+| **Settings** | Graphics, sound, mods, battles against bots and the fixes for the game |
+| **Controls** | Pictures of the touch layouts, flying, gyro, zoom, vibration and the gamepad layout |
 
 The music comes from your own game files. **♪** at the top right turns it off.
 
@@ -185,7 +185,7 @@ There are two modes. The button at the upper edge shows the current one and swit
 | In AIM mode | |
 |---|---|
 | Left half of the screen | Move. The stick appears where your thumb lands. |
-| Right half of the screen | Aim by dragging |
+| Right half of the screen | Aim by dragging. The figure turns with your thumb, as in current shooters. |
 | **FIRE** | Shoot. Leave the thumb there and drag to keep aiming. |
 | **ADS** | Zoom while you hold it |
 | **HERO** | Open an offered hero, press again to accept |
@@ -199,9 +199,26 @@ There are three layouts. The area **Controls** shows them as pictures:
 - **CLAW**: for four fingers, with FIRE at the upper left
 - **CLASSIC**: the buttons of the Wii Remote
 
+### Flying
+
+As soon as you sit in a starship, the buttons change by themselves:
+
+| In a starship | |
+|---|---|
+| Left stick | up and down: speed, left and right: roll |
+| Right stick | Turn the ship |
+| **FIRE** (left and right) | Shoot |
+| **LOCK** / **MISSILE** | Lock on / fire a missile |
+| **EVADE** | Evasive maneuver |
+| **LAND** / **EJECT** | Land / bail out in flight |
+
+Under **Controls › Flying** you choose whether the two sticks apply to all vehicles or not at all, how sensitive the right one is, and whether pulling down raises the nose.
+
 ### Adjusting with CFG
 
-Tap **CFG** in the game. The first page is about the controls: layout (`PRESET`), sensitivity (`SENS`), size and opacity of the buttons and their distance from the edge. You see changes at once. **SAVE** keeps them; without it they are gone when you quit.
+Tap **CFG** in the game. The first page is about the controls: layout (`PRESET`), sensitivity (`SENS`), size and opacity of the buttons and their distance from the edge. You see changes at once. **SAVE** keeps them; without it they are gone when you quit. The upper right corner leads on to the pages `GRAPHICS` and `FLYING`.
+
+**First person:** On the page `GRAPHICS`, `VIEW` switches between `3RD PERSON` and `1ST PERSON`.
 
 **Aiming by tilting (gyro):** Set `GYRO` to `ADS` to aim by tilting the phone while you zoom. `ALWAYS` is always on, `OFF` turns it off.
 
@@ -219,10 +236,14 @@ Bluetooth and USB gamepads work right away. The layout is that of current shoote
 | Y | Switch weapon |
 | LB / RB | Grenade or second ability / switch secondary gear |
 | L3 / R3 | Sprint / melee |
+| Hold L3 in a vehicle | Look back |
+| D-pad up | Order to fighters nearby: follow, hold, as you like |
 | Back | Open an offered hero, press again to accept; hold to change the seat |
 | Start | Pause |
 
 If you prefer the former layout after the Wii buttons, switch **Gamepad like in current shooters** off in the settings. There, **L3 + R3** switches between MENU and AIM.
+
+The gamepad vibrates with hits and explosions, or the phone if there is no gamepad. **Controls › Vibration** sets how strongly.
 
 ## 10. Graphics, sound and performance
 
@@ -242,14 +263,21 @@ On devices with less than about 7 GB of memory the app chooses **Performance** b
 |---|---|---|
 | Internal resolution | `RESOLUTION` | `1x` is the original; higher values are sharper and demand more of the graphics chip. |
 | Dynamic resolution | – | Lowers the resolution while the graphics cannot keep up, and raises it again afterwards. |
-| Frame rate limit | – | `30` keeps the phone cooler and saves battery. The game runs at the same speed. |
+| Frame rate limit | – | `30` keeps the phone cooler and saves battery. The game runs at the same speed. Menus, map and pause have a limit of their own. |
 | Show frames per second | `SHOW FPS` | A small counter in a corner. 60 is perfect, from 30 on it plays well. |
-| Aspect ratio | `ASPECT *` | `4:3` as in the original, `16:9` as real widescreen, or automatic |
-| Volume | `VOLUME` | |
+| Aspect ratio | `ASPECT *` | `4:3` as in the original, `16:9` and `21:9` as real widescreen, `Full` for exactly your screen, or automatic |
+| Field of view | – | How much of your surroundings you see |
+| Cinematic lighting | `LIGHTING` | Stronger colors and deeper shadows. “Cinematic” also lets bright lights glow and demands more of the graphics chip. |
+| Floors and walls at a flat angle | – | Higher values are sharper and cost some performance. |
+| Volume | `VOLUME` | In the app also separately for effects, speech and music |
 | Audio buffer | `LATENCY *` | Raise it if the sound crackles. |
-| VSync, vertex upload | `VSYNC *`, `VERTEX *` | Leave both as they are unless somebody asks you for a test. |
+| VSync, vertex upload, threads | `VSYNC *`, `VERTEX *` | Leave them as they are unless somebody asks you for a test. |
 
 Changes in the app take effect with the next start of the game. In the game under **CFG › GRAPHICS** everything without a `*` works at once; **SAVE** keeps it.
+
+### Battles
+
+Under **Settings › Battles** you decide how hard the bots make it for you (**Easy**, **Normal** or **Hard**), how many fight per team, how long a battle lasts at most and how many points win it. On weak phones, fewer bots are the easiest way to a higher frame rate.
 
 ### Fixes for the game
 
@@ -288,9 +316,10 @@ The app downloads nothing and installs nothing. **Look for updates** on the brid
 | The app reports missing files or an unfinished import. | Import the game files once more, completely, with the whole folder `sys`. |
 | Colab stops in the middle of the build. | Start cell 5 again; what is finished stays. If the session is gone (“disconnected”), begin with cell 1. |
 | Colab cannot load the builder package. | See whether the [releases page](https://github.com/DerFeineOtter/YubNub-Releases/releases) opens in your browser. |
-| The picture stutters. | Choose the profile **Performance**, switch HD textures off and close other apps. If that is not enough, limit the frame rate to 30: that looks calmer than a constant change. |
+| The picture stutters. | Choose the profile **Performance**, switch HD textures off and close other apps. Set fewer bots per team. If that is not enough, limit the frame rate to 30: that looks calmer than a constant change. |
 | The phone gets hot. | Limit the frame rate to 30. |
 | The sound crackles. | Raise the audio buffer to 80 or 120 ms. |
+| The bots are too strong. | Set them to **Easy** under **Settings › Battles**. |
 | A mod has no effect. | Start the game again and look at the labels of the mod. If it says “Source files only”, the game cannot read them. |
 | The game pauses by itself. | After five minutes without input the virtual remote switches off. Press any button. |
 | How do I quit the game? | Swipe the app away in the overview of recent apps. |

@@ -4,6 +4,40 @@
 
 There are no downloads: you [build the app yourself](README.md#build-the-app) from your own game files.
 
+## Episode Beta II: Hyperdrive Overhaul
+
+`v0.0.2-beta` · 24 December 2026 · [all details and numbers, also in German](https://github.com/DerFeineOtter/YubNub-Releases/releases/tag/v0.0.2-beta)
+
+### What's new
+
+- A rebuilt recompiler and threads of their own for game, graphics and sound: full battles on a PC went from about 40 to 60 FPS
+- Direct aiming with mouse, stick and finger instead of the Wii pointer, which stays in the menus
+- Two sticks to fly starships with on the touch screen
+- First person, adjustable field of view, 21:9 and the exact shape of your screen
+- Bots that shoot, flank and drive, with three levels of difficulty
+- Cinematic lighting, Force lightning, engines and trails for all ships
+- Squad orders, looking back from a vehicle, and rumble
+- Number of bots, length of a battle and points to win in the settings
+- Separate volumes for effects, speech and music
+- Saves are backed up before every write
+
+### Fixed
+
+- Capes and kamas that floated or were shifted (X1, Lando, Dooku), and X2's arms in the prologue
+- Black spawn maps on Death Star II, Star Destroyer and Invisible Hand
+- The floor plan is back on the radar in all 15 places
+- AT-RT, gunship, AAC-3 and Nebulon frigate no longer fall apart in the distance
+- The prologue no longer stops when there are too many figures, and missions have fewer dead ends
+- Galactic Conquest runs to its end, and a second one starts with a fresh map
+- Long battles no longer run out of sounds
+- Jammed objects no longer slow the game down
+
+### Known issues
+
+This version has not been tried on real phones yet, only on a PC and in the Android emulator. Large battles can still drop below 30 FPS on phones. Battles are much tougher than before; the bots have an Easy setting. The campaign has not been played by hand from start to end. After five minutes without input the game pauses until you press a button.
+
+<p align="center"><img src="assets/saber-red.svg" width="100%" alt=""></p>
+
 ## Episode Beta I: The Bots Awaken
 
 `v0.0.1-beta` · 23 December 2026

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="YubNub for Android, build it yourself. Episode Beta I: The Bots Awaken.">
+  <img src="assets/banner.svg" width="100%" alt="YubNub for Android, build it yourself. Episode Beta II: Hyperdrive Overhaul.">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
   <a href="RELEASE_NOTES.md">Release notes</a>
 </p>
 
-YubNub is a fan project that brings a classic Wii shooter to Android as a native app. This page has the builder, the guides and the version information the app reads. The builder in the [latest release](https://github.com/DerFeineOtter/YubNub-Releases/releases/latest) contains the full source code.
+YubNub is a fan project that brings a classic Wii shooter to Android as a native app. This page has the builder, the guides and the version information the app reads. The builder in the [latest release](https://github.com/DerFeineOtter/YubNub-Releases/releases/latest), **Beta 0.0.2 “Hyperdrive Overhaul”**, contains the full source code.
 
 **There is no app to download.** A finished app would contain translated game code, and that isn't ours to share. You build it yourself from your own unpacked game files. They are not included here, and we can't help you find them.
 
@@ -72,12 +72,12 @@ The **MENU** / **AIM** button switches between two modes and shows the current o
 | Control | What it does |
 |---|---|
 | Left half of the screen | Move. The joystick appears where your thumb lands. |
-| Right half of the screen | Aim by dragging. |
+| Right half of the screen | Aim by dragging. The figure turns with your thumb. |
 | **FIRE** | Shoot. Keep your thumb down and drag to aim at the same time. |
 | **ADS** | Zoom in while held. |
 | **HERO** | Open an offered hero, press again to accept. |
 | **SEAT** / **ITEM** | Change the seat in a vehicle / switch grenade, gadget or Force power. |
-| **CFG** | Change the controls, and on the second page graphics and sound. **SAVE** keeps the changes. |
+| **CFG** | Change the controls, on the second page graphics and sound, on the third flying. **SAVE** keeps the changes. |
 | **SHOT** / **LOG** | Take a screenshot / share a bug report. |
 
 There are three layouts, which you can pick in **CFG**:
@@ -86,11 +86,15 @@ There are three layouts, which you can pick in **CFG**:
 - **CLAW:** for four fingers
 - **CLASSIC:** the original Wii Remote buttons
 
-Bluetooth and USB gamepads work without setup. The layout is that of current shooters and switches between menu and battle by itself.
+**In a starship** the buttons change by themselves: the left stick sets the speed and rolls, the right one turns the ship, and there are buttons to shoot, lock on, fire a missile, evade, land and bail out.
+
+**First person:** switch `VIEW` under **CFG › GRAPHICS**.
+
+Bluetooth and USB gamepads work without setup. The layout is that of current shooters and switches between menu and battle by itself. D-pad up orders fighters nearby to follow or hold.
 
 ## Settings
 
-Change these on the app's start page, or in the game under **CFG › GRAPHICS**. There, a `*` marks what needs a restart.
+Change these in the app, the profile on the **Bridge** and the rest under **Settings**, or in the game under **CFG › GRAPHICS**. There, a `*` marks what needs a restart.
 
 | Setting | What it does |
 |---|---|
@@ -98,8 +102,11 @@ Change these on the app's start page, or in the game under **CFG › GRAPHICS**.
 | Resolution | `1x` is the original, higher values are sharper and need a faster phone. It can drop by itself when needed. |
 | Frame rate limit | 30 keeps the phone cooler, and the game runs at the same speed. |
 | Show FPS | A small counter in a corner of the picture |
-| Aspect ratio | `4:3`, `16:9` or automatic |
-| Volume, latency | Raise the latency if the sound crackles. |
+| Aspect ratio | `4:3`, `16:9`, `21:9`, exactly your screen or automatic |
+| Field of view | How much of your surroundings you see |
+| Cinematic lighting | Stronger colors and deeper shadows, in two strengths or off |
+| Volume, latency | Effects, speech and music have their own volume. Raise the latency if the sound crackles. |
+| Battles | Bots on Easy, Normal or Hard, their number per team, and how long a battle lasts. Fewer bots help weak phones most. |
 | Fixes for the game | Mistakes of the prototype that YubNub repairs. Each can be switched off. |
 
 All values are also in `YubNub/config.toml`. If you delete the file, the app creates a new one with the defaults.

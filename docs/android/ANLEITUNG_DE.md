@@ -1,6 +1,6 @@
 # YubNub auf dem Android-Handy: Anleitung
 
-*Stand: Beta 0.0.1 · [English guide](GUIDE_EN.md)*
+*Stand: Beta 0.0.2 · [English guide](GUIDE_EN.md)*
 
 YubNub bringt einen klassischen Wii-Shooter als eigene App aufs Handy. Diese Anleitung führt dich vom ersten Klick bis ins Spiel. Vorwissen brauchst du nicht.
 
@@ -166,8 +166,8 @@ Die App öffnet sich mit vier Bereichen:
 |---|---|
 | **Brücke** | Status, **SPIELEN**, Grafikprofil, Import der Spieldaten, Spielstände sichern und wiederherstellen, Update-Prüfung |
 | **Mods** | Mod-Dateien importieren, ein- und ausschalten, Reihenfolge ändern |
-| **Einstellungen** | Grafik, Ton, Mods und die Korrekturen am Spiel |
-| **Steuerung** | Bilder der Touch-Anordnungen, Gyro und Gamepad-Belegung |
+| **Einstellungen** | Grafik, Ton, Mods, Schlachten gegen Bots und die Korrekturen am Spiel |
+| **Steuerung** | Bilder der Touch-Anordnungen, Fliegen, Gyro, Zoom, Vibration und Gamepad-Belegung |
 
 Die Musik kommt aus deinen eigenen Spieldaten. Mit **♪** oben rechts schaltest du sie stumm.
 
@@ -183,7 +183,7 @@ Es gibt zwei Modi. Der Knopf oben am Rand zeigt den aktuellen an und wechselt zw
 | Im Modus AIM | |
 |---|---|
 | Linke Bildschirmhälfte | Laufen. Der Stick erscheint dort, wo dein Daumen aufsetzt. |
-| Rechte Bildschirmhälfte | Zielen durch Ziehen |
+| Rechte Bildschirmhälfte | Zielen durch Ziehen. Die Figur dreht sich direkt mit, wie in aktuellen Shootern. |
 | **FIRE** | Schießen. Lass den Daumen liegen und ziehe, um dabei weiterzuzielen. |
 | **ADS** | Heranzoomen, solange du drückst |
 | **HERO** | Heldenangebot öffnen, noch einmal drücken nimmt an |
@@ -197,9 +197,26 @@ Drei Anordnungen stehen zur Wahl. Der Bereich **Steuerung** zeigt sie als Bild:
 - **CLAW**: für vier Finger, mit FIRE oben links
 - **CLASSIC**: die Knöpfe der Wii-Fernbedienung
 
+### Fliegen
+
+Sobald du in einem Raumschiff sitzt, wechseln die Knöpfe von selbst:
+
+| Im Raumschiff | |
+|---|---|
+| Linker Stick | hoch und runter: Tempo, links und rechts: rollen |
+| Rechter Stick | Schiff drehen |
+| **FIRE** (links und rechts) | Schießen |
+| **LOCK** / **MISSILE** | Ziel erfassen / Rakete abfeuern |
+| **EVADE** | Ausweichmanöver |
+| **LAND** / **EJECT** | Landen / Aussteigen im Flug |
+
+Unter **Steuerung › Fliegen** stellst du ein, ob die beiden Sticks für alle Fahrzeuge gelten oder gar nicht, wie empfindlich der rechte ist und ob Ziehen nach unten die Nase hebt.
+
 ### Anpassen mit CFG
 
-Tippe im Spiel auf **CFG**. Auf der ersten Seite stellst du die Steuerung ein: Anordnung (`PRESET`), Empfindlichkeit (`SENS`), Größe und Deckkraft der Knöpfe und den Abstand zum Rand. Änderungen siehst du sofort. **SAVE** speichert sie, sonst sind sie nach dem Beenden weg.
+Tippe im Spiel auf **CFG**. Auf der ersten Seite stellst du die Steuerung ein: Anordnung (`PRESET`), Empfindlichkeit (`SENS`), Größe und Deckkraft der Knöpfe und den Abstand zum Rand. Änderungen siehst du sofort. **SAVE** speichert sie, sonst sind sie nach dem Beenden weg. Oben rechts geht es weiter zu den Seiten `GRAPHICS` und `FLYING`.
+
+**Ego-Perspektive:** Auf der Seite `GRAPHICS` wechselt `VIEW` zwischen `3RD PERSON` und `1ST PERSON`.
 
 **Zielen durch Neigen (Gyro):** Stelle `GYRO` auf `ADS`, dann zielst du durch Neigen des Handys, solange du heranzoomst. `ALWAYS` gilt immer, `OFF` schaltet es ab.
 
@@ -217,10 +234,14 @@ Bluetooth- und USB-Gamepads funktionieren sofort. Die Belegung entspricht aktuel
 | Y | Waffe wechseln |
 | LB / RB | Granate oder zweite Fähigkeit / zweite Ausrüstung wechseln |
 | L3 / R3 | Sprinten / Nahkampf |
+| L3 halten, im Fahrzeug | Blick zurück |
+| Steuerkreuz hoch | Befehl an Kämpfer in der Nähe: folgen, halten, frei |
 | Back | Heldenangebot öffnen, noch einmal drücken nimmt an; halten wechselt den Sitzplatz |
 | Start | Pause |
 
 Wer lieber die alte Belegung nach den Wii-Knöpfen möchte, schaltet **Gamepad wie in aktuellen Shootern** in den Einstellungen aus. Dort wechselt **L3 + R3** zwischen MENU und AIM.
+
+Bei Treffern und Explosionen vibriert das Gamepad, ohne Gamepad das Handy. Wie stark, stellst du unter **Steuerung › Vibration** ein.
 
 ## 10. Grafik, Ton und Leistung
 
@@ -240,14 +261,21 @@ Bei weniger als etwa 7 GB Arbeitsspeicher wählt die App beim ersten Start von s
 |---|---|---|
 | Interne Auflösung | `RESOLUTION` | `1x` ist das Original, höhere Werte sind schärfer und fordern den Grafikchip. |
 | Dynamische Auflösung | – | Senkt die Auflösung, solange die Grafik nicht nachkommt, und hebt sie danach wieder an. |
-| Bildrate begrenzen | – | `30` hält das Handy kühler und schont den Akku. Das Spiel läuft gleich schnell. |
+| Bildrate begrenzen | – | `30` hält das Handy kühler und schont den Akku. Das Spiel läuft gleich schnell. Für Menüs, Karte und Pause gibt es eine eigene Grenze. |
 | Bilder pro Sekunde anzeigen | `SHOW FPS` | Kleiner Zähler in einer Ecke. 60 ist perfekt, ab 30 spielt es sich gut. |
-| Bildformat | `ASPECT *` | `4:3` wie im Original, `16:9` als echtes Breitbild oder automatisch |
-| Lautstärke | `VOLUME` | |
+| Bildformat | `ASPECT *` | `4:3` wie im Original, `16:9` und `21:9` als echtes Breitbild, `Voll` für genau deinen Bildschirm oder automatisch |
+| Sichtfeld | – | Wie viel du von der Umgebung siehst |
+| Filmisches Licht | `LIGHTING` | Kräftigere Farben und tiefere Schatten. „Kino“ lässt zusätzlich helle Lichter leuchten und fordert den Grafikchip mehr. |
+| Böden und Wände bei flachem Blick | – | Höhere Werte sind schärfer und kosten etwas Leistung. |
+| Lautstärke | `VOLUME` | In der App auch einzeln für Effekte, Sprache und Musik |
 | Tonpuffer | `LATENCY *` | Erhöhe den Wert, falls der Ton knackt. |
-| VSync, Vertex-Upload | `VSYNC *`, `VERTEX *` | Lass beides so, außer jemand bittet dich um einen Test. |
+| VSync, Vertex-Upload, Threads | `VSYNC *`, `VERTEX *` | Lass alles so, außer jemand bittet dich um einen Test. |
 
 Was du in der App änderst, gilt ab dem nächsten Start des Spiels. Im Spiel unter **CFG › GRAPHICS** wirkt alles ohne `*` sofort; **SAVE** speichert es.
+
+### Schlachten
+
+Unter **Einstellungen › Schlachten** bestimmst du, wie schwer die Bots es dir machen (**Leicht**, **Normal** oder **Schwer**), wie viele je Team kämpfen, wie lange eine Schlacht höchstens dauert und wie viele Punkte zum Sieg reichen. Weniger Bots sind auf schwachen Handys der einfachste Weg zu mehr Bildern pro Sekunde.
 
 ### Korrekturen am Spiel
 
@@ -286,9 +314,10 @@ Die App lädt nichts herunter und installiert nichts. Mit **Nach Updates suchen*
 | Die App meldet fehlende Dateien oder einen abgebrochenen Import. | Importiere die Spieldaten noch einmal vollständig, mit dem ganzen Ordner `sys`. |
 | Colab bricht mitten im Bau ab. | Starte Zelle 5 noch einmal, Fertiges bleibt erhalten. Ist die Sitzung ganz weg („Verbindung getrennt“), beginne wieder bei Zelle 1. |
 | Colab kann das Builder-Paket nicht laden. | Prüfe, ob die [Release-Seite](https://github.com/DerFeineOtter/YubNub-Releases/releases) in deinem Browser erreichbar ist. |
-| Das Bild ruckelt. | Wähle das Profil **Leistung**, schalte HD-Texturen aus und schließe andere Apps. Hilft das nicht, begrenze die Bildrate auf 30: Das wirkt ruhiger als ein ständiger Wechsel. |
+| Das Bild ruckelt. | Wähle das Profil **Leistung**, schalte HD-Texturen aus und schließe andere Apps. Stelle weniger Bots je Team ein. Hilft das nicht, begrenze die Bildrate auf 30: Das wirkt ruhiger als ein ständiger Wechsel. |
 | Das Handy wird heiß. | Begrenze die Bildrate auf 30. |
 | Der Ton knackt. | Erhöhe den Tonpuffer auf 80 oder 120 ms. |
+| Die Bots sind zu stark. | Stelle sie unter **Einstellungen › Schlachten** auf **Leicht**. |
 | Eine Mod hat keine Wirkung. | Starte das Spiel neu und sieh dir ihre Schilder an. Steht dort „Nur Quelldateien“, kann das Spiel sie nicht lesen. |
 | Das Spiel pausiert von selbst. | Nach fünf Minuten ohne Eingabe schaltet sich die virtuelle Fernbedienung ab. Drücke einen beliebigen Knopf. |
 | Wie beende ich das Spiel? | Wische die App aus der Übersicht der zuletzt benutzten Apps. |

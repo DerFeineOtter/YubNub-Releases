@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="YubNub for Android, build it yourself. Episode Beta II: Hyperdrive Overhaul.">
+  <img src="assets/banner.svg" width="100%" alt="YubNub, Episode Beta II: Hyperdrive Overhaul. View from a cockpit at the jump to lightspeed; the instruments show 60 FPS, measured on a PC.">
 </p>
 
 <p align="center">

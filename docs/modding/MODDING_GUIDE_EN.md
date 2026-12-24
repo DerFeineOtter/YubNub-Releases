@@ -1,6 +1,6 @@
 # Using and Making Mods for YubNub
 
-*As of Beta 0.0.1 · [Deutsche Anleitung](MODDING_GUIDE_DE.md)*
+*As of Beta 0.0.2 · [Deutsche Anleitung](MODDING_GUIDE_DE.md)*
 
 YubNub loads mods straight from their `.zip` file. The game files in `DATA/` or `YubNub/game/` stay unchanged: switch a mod off and the game is as it was before. Without mods, YubNub behaves exactly as if the system did not exist.
 
